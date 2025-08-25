@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+   <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/018/972/682/original/calculator-3d-application-icon-png.png">
+    <script src="./script.js"></script>
+    <!--tailwind-->
+   <link href="/src/style.css" rel="stylesheet">
+   <!--Bootstrap-->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+   <!--fontawesome-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+  <style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0f0101;
+        }
+    h1{
+     font-family: "Macondo", cursive;
+     text-align: center;
+    }
+    .container{
+           width: 500px;
+           height: 550px;
+           background-color: rgb(124, 36, 10);
+           border: 3px solid rebeccapurple;
+           border-radius: 40px;
+    }
+    .Calculator{
+            background: wheat;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.2);
+            width: 300px;
+            
+        }
+   .calculator button {
+        width: 60px;
+        height: 60px;
+      padding: 35px;
+      font-size: 15px;
+      cursor: pointer;
+      border-radius: 20px;
+      margin: 3px;
+      transition: background-color 0.3s ease;
+    }
+    button:hover{
+        background-color: #b73131;
+    }
+
+    
+     #result{
+        width: 350px;
+        height: 40px;
+        border-width: 2px;
+        border-radius: 10px;
+        padding: 10px;
+        
+    }
+  </style>
+</head>
+<body>
+    <div class="container p-5 mt-5">
+        <div class="calculator">
+          <h1><b>Calcuator</b></h1>
+          <input id="result" type="text" placeholder="Enter" class="text-red">
+        
+    <div>
+       <button class="bg-pink" type="button" onclick="displayNumber(7)">7</button>
+     <button type="button" onclick="displayNumber(8)">8</button>
+      <button type="button" onclick="displayNumber(9)">9</button>
+       <button type="button" onclick="displayNumber('*')">x</button>
+    </div>
+    <div>
+         <button type="button" onclick="displayNumber(4)">4</button>
+         <button type="button" onclick="displayNumber(5)">5</button>
+          <button type="button" onclick="displayNumber(6)">6</button>
+           <button type="button" onclick="displayNumber('*')">-</button>
+    </div>
+    <div>
+         <button type="button" onclick="displayNumber(1)">1</button>
+             <button type="button" onclick="displayNumber(2)">2</button>
+              <button type="button" onclick="displayNumber(3)">3</button>
+               <button type="button" onclick="displayNumber('*')">+</button>
+    </div>
+    <div>
+     <button type="button" onclick="clearText()">AC</button>
+                 <button type="button" onclick="displayNumber(0)">0</button>
+                  <button type="button" onclick="displayNumber('*')">/</button>
+                   <button type="button" onclick="calculator()">=</button>
+          
+    </div>        
+    <div>
+          <button type="button" onclick="lastDigit()">Back</button>
+    </div>
+    </div>
+    
+    </div>
+    
+       
+        
+            
+                
+       
+    
+            
+   
+</body>
+</html>
